@@ -1,0 +1,6 @@
+{
+  "name": "RailPulse PMO — Infrastructure & Consulting Project Control Copilot",
+  "description": "Executive Earned Value Management (EVM), margin recovery simulator, and Steering-Committee Copilot for European Railway, Energy, and Digital Transformation PMO teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
